@@ -9,4 +9,4 @@
 * Finally, you need to disable PPAPI Flash to force NPAPI.
   * about:plugins -> Detail (Upper Right) -> **Flash -> PPAPI -> Disable**.
 
-![http://wiki.ctouch.googlecode.com/hg/img/ppapi.jpg](http://wiki.ctouch.googlecode.com/hg/img/ppapi.jpg)
+![http://i.imgur.com/ZPZbXcA.jpg](http://i.imgur.com/ZPZbXcA.jpg)

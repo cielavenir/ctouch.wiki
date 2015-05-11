@@ -1,16 +1,16 @@
-* FrontPage
+* [FrontPage](FrontPage)
 
-* [Chrome31](Chrome31.md)
+* [Chrome31](Chrome31)
 
-* [EnableSound](EnableSound.md)
+* [EnableSound](EnableSound)
 
 * ChromeInstallEasy
-* [ChromeInstall](ChromeInstall.md)
-* [SafariInstall](SafariInstall.md)
-* [OperaInstall](OperaInstall.md)
-* [KnownIssues](KnownIssues.md)
-* [NPAPIFlash](NPAPIFlash.md)
-* [Build](Build.md)
-* [WhatIscTouch](WhatIscTouch.md)
+* [ChromeInstall](ChromeInstall)
+* [SafariInstall](SafariInstall)
+* [OperaInstall](OperaInstall)
+* [KnownIssues](KnownIssues)
+* [NPAPIFlash](NPAPIFlash)
+* [Build](Build)
+* [WhatIscTouch](WhatIscTouch)
 
-* [SideBar](SideBar.md)
+* [SideBar](_Sidebar)

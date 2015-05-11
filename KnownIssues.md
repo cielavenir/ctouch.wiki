@@ -7,7 +7,7 @@
 
 ### Note
 * Flash isn't working very well.
-  * [NPAPIFlash](NPAPIFlash.md)
+  * [NPAPIFlash](NPAPIFlash)
 * 1.6.3.20720's fillText() fix is too nasty.
   * (By the way Safari 6 also requires this fix currently.)
   * Now that **I have found that is ExGame itself bug**, I have reported it as Android Chrome's bug.

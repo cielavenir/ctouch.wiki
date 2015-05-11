@@ -10,15 +10,15 @@
 ---
 * Supported browsers: Chrome / Chromium / SRWareIron / ComodoDragon / MaxthonClassic / Safari / Opera 15+)
   * MaxthonClassic: Download crx (hosted on sf.net) to install cTouch.
-  * Opera 15+: https://code.google.com/p/ctouch/wiki/OperaInstall
-  * Safari: https://code.google.com/p/ctouch/wiki/SafariInstall
-  * Others: https://code.google.com/p/ctouch/wiki/ChromeInstall
+  * Opera 15+: https://github.com/cielavenir/ctouch/wiki/OperaInstall
+  * Safari: https://github.com/cielavenir/ctouch/wiki/SafariInstall
+  * Others: https://github.com/cielavenir/ctouch/wiki/ChromeInstall
     * According to cTouch Test Suite, **gree::2826 is unplayable on Safari and Opera**
 
 * This extension emulates some JavaScript properties to mimic iPhone/Android.
 * They will think you are using smartphone **via Wi-Fi**...
 * cTouch Test Suite
-  * https://ctouch.googlecode.com/hg/ctouch_test/index.html
+  * http://rawgit.com/cielavenir/ctouch/master/ctouch_test/index.html
 * Japanese support
   * http://blog.livedoor.jp/ferias/archives/51754122.html
   * Or mention @cielavenir on twitter!
@@ -33,7 +33,7 @@
 * 2014 Jan 12
   * cTouch (filesystem) support.has been recovered on Chrome 33. Congratulations!
   * Thank you so much @scraped\_t for great information.
-* 2013 Nov 15 about Chrome31/32 https://code.google.com/p/ctouch/wiki/Chrome31
+* 2013 Nov 15 about Chrome31/32 https://github.com/cielavenir/ctouch/wiki/Chrome31
 * 2013 Nov 10
   * passing `--allow-file-access-from-files --disable-web-security` will revive cTouch (filesystem) on Chrome 31. But this is definitely a workaround.
 * 2013 Oct 10
@@ -50,14 +50,14 @@
   * cTouchZは保守状態に移行します。
   * なおBLEACHの不具合はまだ直せていません。難航しています。
 
-* [Chromiumおよび派生ブラウザで音声を有効にする方法](EnableSound.md)
-* [FAQJp](FAQJp.md)
+* [Chromiumおよび派生ブラウザで音声を有効にする方法](EnableSound)
+* [FAQJp](FAQJp)
 * 2013 Apr 2
   * cTouchZ cannot touch ゆずぱら either. I'm fixing it with high priority!
   * ゆずぱら・アヴァロンの騎士はウィンドウ幅を狭くするとタッチ可能です。
 * 2013 Mar 20
   * 私自身が時折忘れているので、cTouchとは何かについて記録しておきます(面接用の備忘録含む)。
-  * [WhatIscTouch](WhatIscTouch.md)
+  * [WhatIscTouch](WhatIscTouch)
 
 ---
 * **cTouch (filesystem) Recommended.** **Note: You need Chrome 20-30 or 33+. Chrome 31/32 are not working.**
