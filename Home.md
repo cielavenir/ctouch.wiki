@@ -1,7 +1,8 @@
 ## cTouch
 
 * 2014 Oct 23:
-  * Sound test: http://areweplayingyet.org/ https://github.com/soundcloud/areweplayingyet/
+  * Sound test: https://areweplayingyet.herokuapp.com/ (https://github.com/soundcloud/areweplayingyet/)
+  * Mirror: https://cielavenir.github.io/areweplayingyet/
   * For example, gree::58737 uses aac(m4a) and gbf.mbga uses mp3.
 * 2014 Sep 8: Migration done successfully.
   * As I said before, google code downloads stopped working. Further off-store release will be pushed to sourceforge.
