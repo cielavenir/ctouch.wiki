@@ -1,5 +1,9 @@
 ## cTouch
 
+* 2016 Aug 7:
+  * cTouch (true) has been released finally!
+  * Per-tab option will be added as a *paid* option...
+
 * 2014 Oct 23:
   * Sound test: https://areweplayingyet.herokuapp.com/ (https://github.com/soundcloud/areweplayingyet/)
   * Mirror: https://cielavenir.github.io/areweplayingyet/
@@ -25,14 +29,12 @@
   * Or mention @cielavenir on twitter!
 
 ---
-* 2014 Jun 25
-  * Firefox test version: https://dl.dropboxusercontent.com/u/46196585/ctouch_r3.xpi
 * 2014 May 7
   * Now Opera is supported officially.
 * 2014 Mar 1
   * **Chrome 33 stable was released. If you are using Chrome 31 or 32, update ASAP.**
 * 2014 Jan 12
-  * cTouch (filesystem) support.has been recovered on Chrome 33. Congratulations!
+  * cTouch (filesystem) support has been recovered on Chrome 33. Congratulations!
   * Thank you so much @scraped\_t for great information.
 * 2013 Nov 15 about Chrome31/32 https://github.com/cielavenir/ctouch/wiki/Chrome31
 * 2013 Nov 10
@@ -61,7 +63,10 @@
   * [WhatIscTouch](WhatIscTouch)
 
 ---
-* **cTouch (filesystem) Recommended.** **Note: You need Chrome 20-30 or 33+. Chrome 31/32 are not working.**
+* **cTouch (true) Recommended.** **Note: You need Chrome 39+. 54+ are also OK.**
+  * https://chrome.google.com/webstore/detail/nandgdgkehbimcjgfnkcebjkidimenee
+
+* cTouch (filesystem) Note: You need Chrome 20-30 or 33-53. Chrome 31/32/54+ are not working.
   * https://chrome.google.com/webstore/detail/iemofinbkpbpamdjljafoheiaamajgdn
 * <font color='lightgray'>cTouch (browserUA)</font>
   * https://chrome.google.com/webstore/detail/mmdfdidopkacakhmchghgjdcfdnbhmej
@@ -69,6 +74,11 @@
   * https://chrome.google.com/webstore/detail/blebjmmceflglbgfanihlnlhjbbdpdkp
 * cTouch external daemon (Chrome) **You need Chrome 24. If 23 or lower, consider using WEBrick.**
   * https://chrome.google.com/webstore/detail/abmbnealdnngelmgbiiblpcpbapmmlkd
+
+* cTouch Safari/Firefox
+  * https://sourceforge.net/projects/ctouch/files/
+
+
 * POSTize (If there is password field, change the form method to POST)
   * パスワードフィールドがフォームに含まれる場合、リクエストをPOSTに変更します。
   * https://chrome.google.com/webstore/detail/lcfolddbfnhkofpflmelholfpbhflakm
