@@ -1,5 +1,11 @@
 ## cTouch
 
+* 2017 Mar 16:
+  * We now support Edge!
+  * But for a while only browserUA edition is supported.
+    * Usage: https://github.com/cielavenir/ctouch/wiki/Chrome31#ctouch-browserua
+  * Binary release: https://www.dropbox.com/s/25cn2phefx6x8x2/ctouch_browserua_edge.zip
+
 * 2016 Aug 7:
   * cTouch (true) has been released finally!
   * Per-tab option will be added as a *paid* option...
